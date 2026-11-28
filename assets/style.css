@@ -137,3 +137,51 @@ section{scroll-margin-top:12px}
 .faq summary::marker{color:var(--corail-fonce)}
 .faq details[open] summary{border-bottom:1px solid var(--trait)}
 .faq details p{margin:12px 0 16px;color:var(--gris)}
+
+/* Pages guides (spots, régions, saisons, cadeau, à propos) */
+.page{padding:36px 0 0}
+.prose{max-width:860px}
+.prose h1{font-family:var(--f-titre);font-weight:600;font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:8px 0 14px}
+.prose h2{font-family:var(--f-titre);font-weight:500;font-size:clamp(1.45rem,3vw,1.9rem);line-height:1.2;margin:44px 0 14px}
+.prose h3{font-size:1.12rem;margin:0 0 4px}
+.prose p{max-width:68ch}
+.chapo{font-size:1.15rem;color:var(--gris);font-style:italic}
+.petit{font-size:.9rem;color:var(--gris)}
+.ariane ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0 0 18px;font-size:.88rem;color:var(--gris)}
+.ariane li+li::before{content:"›";margin-right:6px}
+.ariane a{color:var(--gris)}
+.faits{padding-left:20px;display:grid;gap:8px}
+.faits b{font-weight:600}
+.table-wrap{overflow-x:auto;border:1px solid var(--trait);background:#fff}
+.spots-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.spots-table th{font-family:var(--f-etiq);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;text-align:left;color:var(--ocean);background:var(--papier-2)}
+.spots-table th,.spots-table td{padding:9px 12px;border-bottom:1px solid var(--trait);vertical-align:top}
+.spots-table td b{font-weight:600}
+.mythe{color:var(--corail-fonce)}
+.liens-regions{display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;list-style:none}
+.grille-regions{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.carte-region{display:grid;gap:2px;padding:16px 18px;border:1px solid var(--trait);background:#fff;text-decoration:none;height:100%}
+.carte-region:hover{border-color:var(--ocean)}
+.carte-region .nb{font-family:var(--f-affiche,var(--f-titre));font-size:2rem;line-height:1;color:var(--corail-fonce)}
+.carte-region .rn{font-weight:600}
+.carte-region .rx{font-size:.85rem;color:var(--gris)}
+.saison{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:150px}
+.saison li{display:flex;flex-direction:column-reverse;align-items:center;gap:6px;height:100%}
+.saison .b{display:block;width:100%;height:calc(var(--n)*20%);background:var(--ocean);border-radius:2px 2px 0 0}
+.saison .m{font-family:var(--f-etiq);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gris)}
+.idees{padding:0;list-style:none;display:grid;gap:22px}
+.idees p{margin:0;color:var(--gris)}
+.promo{background:var(--ocean);color:var(--papier);margin-top:64px;padding:48px 0}
+.promo-in{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center}
+.promo img{box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.promo h2{font-family:var(--f-titre);font-weight:500;font-size:clamp(1.5rem,3vw,2rem);margin:6px 0 10px}
+.promo p{color:var(--ecume);max-width:56ch}
+.promo .etiq{color:var(--soleil-haut)}
+.promo .btn-ligne{border-color:var(--papier);color:var(--papier)}
+.promo .btn-ligne:hover{background:var(--papier);color:var(--encre)}
+.pied-plan .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pied-plan .etiq{margin:0 0 8px}
+.plan{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.pied-plan .copy{display:block;margin-top:24px;padding-top:16px;border-top:1px solid var(--trait)}
+@media (max-width:860px){.pied-plan .wrap{grid-template-columns:1fr}.promo-in{grid-template-columns:1fr}.promo img{max-width:200px}}
+@media (max-width:520px){.spots-table{font-size:.86rem}.spots-table th,.spots-table td{padding:8px}}
